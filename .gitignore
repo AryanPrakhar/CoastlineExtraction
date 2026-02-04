@@ -1,0 +1,10 @@
+# general ignores
+/venv/
+**/.idea/
+**/*.pyc
+**/*.env
+
+# specific directory/file ignores
+/data/
+**/*.code-workspace
+
